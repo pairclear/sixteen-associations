@@ -1,12 +1,23 @@
-<p align="center"><img src="assets/chain-example.png" alt="Пример цепочки 16 ассоциаций: 16 слов попарно сводятся к одному" width="720"></p>
+<a href="https://pairclear.github.io/sixteen-associations/?lang=ru"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.ru.png">
+  <img alt="PairClear: 16 ассоциаций" src="assets/banner-light.ru.png" width="100%">
+</picture></a>
 
 # 16 ассоциаций: бесплатное упражнение для саморефлексии в браузере
 
 **[Открыть инструмент →](https://pairclear.github.io/sixteen-associations/?lang=ru)** · [English](README.md) · [Промпт для ChatGPT](prompts/chatgpt-ru.md) · [Скилл для Claude](SKILL.md)
 
-![Без установки](https://img.shields.io/badge/установка-не%20нужна-2ea44f) ![Работает офлайн](https://img.shields.io/badge/работает-офлайн-2ea44f) ![Без слежки](https://img.shields.io/badge/аналитика-нет-2ea44f) [![PairClear](https://img.shields.io/badge/сделано-PairClear-b85c3c)](https://pairclear.com/ru/?utm_source=github&utm_medium=readme&utm_campaign=sixteen-associations)
+![Без установки](https://img.shields.io/badge/установка-не%20нужна-3a362e) ![Работает офлайн](https://img.shields.io/badge/работает-офлайн-3a362e) ![Без слежки](https://img.shields.io/badge/аналитика-нет-3a362e) [![PairClear](https://img.shields.io/badge/сделано-PairClear-b5613f?labelColor=16150f&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI%2BPHBhdGggZD0iTTEzIDVDNSAxMyA1IDI3IDEzIDM1TTI3IDVDMzUgMTMgMzUgMjcgMjcgMzUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI0LjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjIwIiBjeT0iMjAiIHI9IjQuNCIgZmlsbD0iI0UwOEE2MyIvPjwvc3ZnPg%3D%3D)](https://pairclear.com/ru/tests/?utm_source=github&utm_medium=readme&utm_campaign=sixteen-associations)
 
 > **Саморефлексия, а не диагностика.** Это упражнение не тест, не диагностика и не терапия. Оно ничего не измеряет и не заменяет специалиста. Если есть мысли навредить себе или дома есть насилие, позвони в экстренную службу (112) или найди бесплатную линию поддержки на [findahelpline.com](https://findahelpline.com).
+
+## Как это выглядит
+
+<p align="center"><img src="assets/demo.gif" alt="Демонстрация: 16 ассоциаций (пример выдуман, интерфейс на английском)" width="820"></p>
+
+<p align="center"><img src="assets/chain-example.png" alt="Пример цепочки 16 ассоциаций: 16 слов попарно сводятся к одному" width="720"></p>
+
+**[Открыть в браузере →](https://pairclear.github.io/sixteen-associations/?lang=ru)** Работает без установки, ничего не отправляет.
 
 Ты пишешь 16 ассоциаций на одну тему и попарно сводишь их к одному слову: 16 → 8 → 4 → 2 → 1. Итоговое слово и путь к нему становятся поводом подумать, что эта тема на самом деле значит для тебя.
 
@@ -59,6 +70,19 @@
 ## Как помочь
 
 Переводы приветствуются: добавь объект языка в `T` в `index.html` и файл промпта в `prompts/`. Пожалуйста, сохраняй тексты про безопасность и формулировку «не диагностика».
+
+## Другие бесплатные инструменты PairClear
+
+| Репозиторий | Что это |
+|---|---|
+| [Психологические линзы](https://github.com/pairclear/psychology-lenses) | Одна ситуация глазами Фрейда, Юнга, КПТ и ещё 5 школ |
+| [Дневник отношений](https://github.com/pairclear/reflection-journal) | Вопросы после ссоры, перед трудным разговором, раз в неделю |
+| [Мысли после ссоры](https://github.com/pairclear/conflict-thought-diary) | Дневник мыслей (КПТ) для конфликтов в паре |
+| [Я не психотерапевт](https://github.com/pairclear/not-a-therapist) | Правила безопасности для ИИ-чатов об отношениях |
+| [Опросники об отношениях](https://github.com/pairclear/relationship-questionnaires) | Семь коротких открытых опросников в браузере |
+| [Набор для работы с парами](https://github.com/pairclear/couples-counseling-kit) | Шаблоны, домашние задания и ИИ-промпты для специалистов |
+
+Все инструменты и статьи: [pairclear.com](https://pairclear.com/ru/?utm_source=github&utm_medium=readme&utm_campaign=sixteen-associations) · [github.com/pairclear](https://github.com/pairclear)
 
 ## Лицензия
 
