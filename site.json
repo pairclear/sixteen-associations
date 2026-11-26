@@ -1,0 +1,29 @@
+{
+  "en": {
+    "name": "16 associations",
+    "title": "16 associations: a free self-reflection exercise in your browser",
+    "description": "Write 16 words about one topic and merge them in pairs down to one word. A quiet self-reflection exercise that runs in your browser and sends nothing anywhere."
+  },
+  "ru": {
+    "name": "16 ассоциаций",
+    "title": "16 ассоциаций: бесплатное упражнение для саморефлексии онлайн",
+    "description": "Напишите 16 слов об одной теме и сводите их попарно к одному. Тихое упражнение для саморефлексии: работает в браузере и ничего не отправляет."
+  },
+  "llms_intro": "A single-page exercise: the user picks a topic (for example \"our relationship\"), writes 16 associations, then merges them in pairs 16 → 8 → 4 → 2 → 1. The final word is a starting point for reflection, not a result or a test score.",
+  "files": [
+    [
+      "prompts/chatgpt-en.md",
+      "ChatGPT prompt",
+      "runs the exercise in any chat"
+    ],
+    [
+      "SKILL.md",
+      "Claude skill",
+      "the same exercise as an agent skill"
+    ]
+  ],
+  "slug": "sixteen-associations",
+  "url": "https://pairclear.github.io/sixteen-associations/",
+  "repo": "https://github.com/pairclear/sixteen-associations",
+  "updated": "2026-11-26"
+}

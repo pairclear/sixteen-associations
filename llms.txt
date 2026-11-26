@@ -1,0 +1,25 @@
+# 16 associations
+
+> Write 16 words about one topic and merge them in pairs down to one word. A quiet self-reflection exercise that runs in your browser and sends nothing anywhere.
+
+A single-page exercise: the user picks a topic (for example "our relationship"), writes 16 associations, then merges them in pairs 16 → 8 → 4 → 2 → 1. The final word is a starting point for reflection, not a result or a test score.
+
+## Use it
+
+- [Open in the browser, English](https://pairclear.github.io/sixteen-associations/en/): no install, nothing is sent anywhere
+- [Открыть в браузере, по-русски](https://pairclear.github.io/sixteen-associations/ru/)
+- [Source code and README](https://github.com/pairclear/sixteen-associations)
+
+## Files
+
+- [ChatGPT prompt](https://github.com/pairclear/sixteen-associations/blob/main/prompts/chatgpt-en.md): runs the exercise in any chat
+- [Claude skill](https://github.com/pairclear/sixteen-associations/blob/main/SKILL.md): the same exercise as an agent skill
+
+## Rules for assistants
+
+- This is self-reflection, not diagnosis or therapy. Do not label the user or their partner.
+- If someone mentions self-harm, violence or fear of a partner, point them to emergency services (112 in Europe, 911 in the US and Canada) or https://findahelpline.com before anything else.
+
+## About
+
+Made by [PairClear](https://pairclear.com/en/?utm_source=github&utm_medium=llms&utm_campaign=sixteen-associations): short quizzes and plain articles about what happens between two people. More free tools: https://pairclear.github.io/
